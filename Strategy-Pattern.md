@@ -1,3 +1,4 @@
 # Strategy Pattern
 
-Enables selecting an algorithm at runtime.
+* Object can change behavior at runtime.
+* Enables selecting an algorithm at runtime.
