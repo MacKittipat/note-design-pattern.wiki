@@ -26,3 +26,10 @@ a.makeSound();
 a = new Dog();
 a.makeSound();
 ```
+
+### 3. Favor composition over inheritance
+
+A class contain instances of other classes that implement the desired functionality.
+
+* Inheritance = IS-A
+* Composition = HAS-A 
