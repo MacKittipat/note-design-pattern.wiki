@@ -14,6 +14,9 @@
 
 ### Interface segregation principle
 
+* Clients should not be forced to depend upon interface members they do not use
+* Create multiple, smaller, cohesive interfaces.
+
 ### Dependency inversion principle
 
 
