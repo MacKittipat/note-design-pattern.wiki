@@ -59,9 +59,9 @@ class Knife implements Weapon {
 ```
 
 ### Liskov substitution principle
-
-* You should design your classes so that client dependencies can be substituted with subclasses without the client knowing about the change.
+* Ability to replace any instance of parent class with an instance of one of its child classes without negative side effects.
 * Any child type of a parent type should be able to stand in for that parent without things blowing up.
+
 
 ### Interface segregation principle
 
