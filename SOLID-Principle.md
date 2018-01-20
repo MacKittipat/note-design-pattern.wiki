@@ -212,6 +212,55 @@ class RobotCat implements Walkable {
 
 ### Dependency inversion principle
 
+* High level modules should not depend on low level modules, both should depend on abstractions. 
+* Abstractions should not depend on details. Details should depend upon abstractions
+
+***Benefit ***
+
+* Easy to write unit test.
+* Easy to change when high level module want to change low level module.
+
+```java
+
+class StorageService {
+
+    public void store(Object o) {
+        // StorageService depend on FileStorage. 
+        FileStorage fs = new FileStorage(); 
+        fs.save(o);
+    }
+}
+
+class FileStorage {
+    public void save(Object o) {
+    }
+}
+
+// TO BE
+
+class StorageService {
+    private Storage storage;
+
+    public void setStorage(Storage storage) {
+        this.storage = storage;
+    }
+
+    public void store(Object o) {
+        storage.save(o);
+    }
+}
+
+interface Storage {
+    void save(Object o);
+}
+
+class FileStorage implements Storage {
+    public void save(Object o) {
+    }
+}
+
+```
+
 ***
 
 **Reference** 
