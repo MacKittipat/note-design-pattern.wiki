@@ -152,7 +152,7 @@ class Square extends Rectangle {
 * Create multiple, smaller, cohesive interfaces.
 * Cohesive, meaning they have groups of operations that logically belong together.
 
-**Benefit**
+**Benefit** : 
 
 * Client class don't have to override unnecessary method from Interface.
 
@@ -215,7 +215,7 @@ class RobotCat implements Walkable {
 * High level modules should not depend on low level modules, both should depend on abstractions. 
 * Abstractions should not depend on details. Details should depend upon abstractions
 
-***Benefit ***
+**Benefit** :
 
 * Easy to write unit test.
 * Easy to change when high level module want to change low level module.
