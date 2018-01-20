@@ -148,8 +148,63 @@ class Square extends Rectangle {
 
 ### Interface segregation principle
 
-* Clients should not be forced to depend upon interface members they do not use
+* Clients should not be forced to implement interface that they does not use.
 * Create multiple, smaller, cohesive interfaces.
+* Cohesive, meaning they have groups of operations that logically belong together.
+
+```java
+
+interface Cat {
+    void walk();
+    void eat();
+}
+
+class PersianCat implements Cat {
+    public void walk() {
+        System.out.println("PersianCat is walking");
+    }
+
+    public void eat() {
+        System.out.println("PersianCat is eating");
+    }
+}
+
+class RobotCat implements Cat {
+    public void walk() {
+        System.out.println("RobotCat is walking");
+    }
+
+    public void eat() {
+        // Robot cat don't really need to eat.
+    }
+}
+
+// TO BE 
+
+interface Walkable {
+    void walk();
+}
+
+interface Eatable {
+    void eat();
+}
+
+class PersianCat implements Walkable, Eatable {
+    public void walk() {
+        System.out.println("PersianCat is walking");
+    }
+
+    public void eat() {
+        System.out.println("PersianCat is eating");
+    }
+}
+
+class RobotCat implements Walkable {
+    public void walk() {
+        System.out.println("RobotCat is walking");
+    }
+}
+```
 
 ### Dependency inversion principle
 
