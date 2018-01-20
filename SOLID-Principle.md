@@ -152,6 +152,10 @@ class Square extends Rectangle {
 * Create multiple, smaller, cohesive interfaces.
 * Cohesive, meaning they have groups of operations that logically belong together.
 
+**Benefit**
+
+* Client class don't have to override unnecessary method from Interface.
+
 ```java
 
 interface Cat {
