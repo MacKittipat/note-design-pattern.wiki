@@ -31,3 +31,6 @@ A class contain instances of other classes that implement the desired functional
 
 * Inheritance = IS-A
 * Composition = HAS-A 
+
+### 4. Strive for loosely coupled designs between objects and interact.
+
