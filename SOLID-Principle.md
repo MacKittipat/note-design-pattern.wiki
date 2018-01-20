@@ -62,6 +62,89 @@ class Knife implements Weapon {
 * Ability to replace any instance of parent class with an instance of one of its child classes without negative side effects.
 * Any child type of a parent type should be able to stand in for that parent without things blowing up.
 
+```java
+public class App {
+    public static void main(String[] args) {
+        Rectangle r = new Rectangle();
+        r.setHeight(10);
+        r.setWidth(5);
+        System.out.println(r.area()); // 50
+
+        r = new Square();
+        r.setHeight(10);
+        r.setWidth(5);
+        System.out.println(r.area()); // 50, Wrong because Height and width of Square must equal.
+    }
+}
+
+class Rectangle {
+    private int width;
+    private int height;
+
+    public void setWidth(int width) {
+        this.width = width;
+    }
+
+    public void setHeight(int height) {
+        this.height = height;
+    }
+
+    public int area() {
+        return width * height;
+    }
+}
+
+class Square extends Rectangle {
+
+}
+
+// TO BE
+
+public class App {
+    public static void main(String[] args) {
+        Rectangle r = new Rectangle();
+        r.setHeight(10);
+        r.setWidth(5);
+        System.out.println(r.area()); // 50
+
+        r = new Square();
+        r.setHeight(10);
+        r.setWidth(5);
+        System.out.println(r.area()); // 25
+    }
+}
+
+class Rectangle {
+    private int width;
+    private int height;
+
+    public void setWidth(int width) {
+        this.width = width;
+    }
+
+    public void setHeight(int height) {
+        this.height = height;
+    }
+
+    public int area() {
+        return width * height;
+    }
+}
+
+class Square extends Rectangle {
+    @Override
+    public void setWidth(int width) {
+        super.setWidth(width);
+        super.setHeight(width);
+    }
+
+    @Override
+    public void setHeight(int height) {
+        super.setWidth(height);
+        super.setHeight(height);
+    }
+}
+```
 
 ### Interface segregation principle
 
