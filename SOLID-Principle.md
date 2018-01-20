@@ -5,7 +5,7 @@
 
 **Benefit** : 
 * Class can be reusable.
-* Easy to find problem in class.
+* Easy to find where the problem come from
 
 ### Open-Closed Principle
 
