@@ -213,11 +213,12 @@ class RobotCat implements Walkable {
 ### Dependency inversion principle
 
 * High level modules should not depend on low level modules, both should depend on abstractions. 
-* Abstractions should not depend on details. Details should depend upon abstractions
+* Abstractions should not depend on details. Details should depend upon abstractions.
+* Use dependency injection to reduce coupling between class.
 
 **Benefit** :
 
-* Easy to write unit test.
+* Easy to write unit test. We can mock low level modules
 * Easy to change when high level module want to change low level module.
 
 ```java
