@@ -1,0 +1,1 @@
+* Acquiring new behavior by composing object
