@@ -35,3 +35,7 @@ A class contain instances of other classes that implement the desired functional
 ### 4. Strive for loosely coupled designs between objects and interact.
 
 ### 5. Classes should be open for extension but closed for modification.
+
+### 6. Depend upon abstractions. Do not depend upon concrete classes.
+
+High level component should not depend on low level component, rather, they should both depend on abstractions.
