@@ -34,3 +34,4 @@ A class contain instances of other classes that implement the desired functional
 
 ### 4. Strive for loosely coupled designs between objects and interact.
 
+### 5. Classes should be open for extension but closed for modification.
