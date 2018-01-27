@@ -1,0 +1,1 @@
+* Ensure that one and only one object is instantiated for a given class
