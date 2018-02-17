@@ -1,0 +1,1 @@
+Decouples an object, making a request from the one that knows how to perform it.
