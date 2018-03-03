@@ -39,3 +39,5 @@ A class contain instances of other classes that implement the desired functional
 ### 6. Depend upon abstractions. Do not depend upon concrete classes.
 
 High level component should not depend on low level component, rather, they should both depend on abstractions.
+
+### 7. Principle of Least Knowledge : Talk only to your immediate friends.
