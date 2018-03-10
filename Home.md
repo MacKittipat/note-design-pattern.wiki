@@ -8,3 +8,4 @@
 8. [Command Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Command-Pattern)
 9. [Adapter Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Adapter-Pattern)
 10. [Facade Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Facade-Pattern)
+11. [Template Method Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Template-Method)
