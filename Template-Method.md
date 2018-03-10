@@ -1,0 +1,1 @@
+* Defines the steps of an algorithms and allows subclass to provide the implementation for one or more step.
