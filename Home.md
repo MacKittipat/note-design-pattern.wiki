@@ -3,7 +3,7 @@
 3. [Strategy Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Strategy-Pattern)
 4. [Observer Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Observer-Pattern)
 5. [Decorator Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Decorator-Pattern)
-6. [Factory Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Factory-Method-Pattern)
+6. [Factory Method Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Factory-Method-Pattern)
 7. [Singleton Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Singleton-Pattern)
 8. [Command Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Command-Pattern)
 9. [Adapter Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Adapter-Pattern)
