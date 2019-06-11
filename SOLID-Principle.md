@@ -271,3 +271,4 @@ class FileStorage implements Storage {
 * https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design
 * https://dzone.com/articles/the-solid-principles-in-real-life
 * http://deviq.com/solid/
+* https://medium.com/@andy.sek94/s-o-l-i-d-principles-for-software-development-611b5f7170de
