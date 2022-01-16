@@ -6,6 +6,7 @@
 * **Creational**
   * [Singleton Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Singleton-Pattern)
   * [Factory Method Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Factory-Method-Pattern)
+  * [Builder Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Builder-Pattern)
 
 * **Structural**
   * [Decorator Pattern](https://github.com/MacKittipat/note-design-pattern/wiki/Decorator-Pattern)
