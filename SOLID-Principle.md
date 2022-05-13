@@ -216,6 +216,7 @@ class RobotCat implements Walkable {
 * High level modules should not depend on low level modules, both should depend on abstractions. 
 * Abstractions should not depend on details. Details should depend upon abstractions.
 * Use dependency injection to reduce coupling between class.
+* While dependency injection is a design pattern that allows us to separate creation from use.
 
 **Benefit** :
 
