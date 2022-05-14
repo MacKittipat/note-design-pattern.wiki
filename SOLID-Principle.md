@@ -3,6 +3,8 @@
 * A class should have one and only one reason to change
 * Meaning that a class should only have one job.
 * Solution : Aim for high cohesion and low coupling
+  * High cohesion : The degree to which the elements inside a module belong together
+  * Low coupling : The degree of interdependence between software modules
 
 **Benefit** : 
 * Class can be reusable.
