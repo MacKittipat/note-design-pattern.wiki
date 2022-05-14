@@ -2,7 +2,7 @@
 
 * A class should have one and only one reason to change
 * Meaning that a class should only have one job.
-* high cohesion and low coupling
+* Solution : Aim for high cohesion and low coupling
 
 **Benefit** : 
 * Class can be reusable.
