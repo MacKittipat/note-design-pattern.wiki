@@ -2,6 +2,7 @@
 
 * A class should have one and only one reason to change
 * Meaning that a class should only have one job.
+* High cohesion
 
 **Benefit** : 
 * Class can be reusable.
