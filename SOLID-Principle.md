@@ -65,7 +65,8 @@ class Knife implements Weapon {
 * Ability to replace any instance of parent class with an instance of one of its child classes without negative side effects.
 * Any child type of a parent type should be able to stand in for that parent without things blowing up.
 * Derived class must be usable through the base class interface, without the need for the user to know the different.
-
+* Objects of a superclass should be replaceable with objects of a subclass without affecting the correctness of the program
+  * An example of this is with a Bird base class. You might assume that it should have a fly method. But what about the birds that can’t fly? Like a Penguin. In this example, fly should not be in the base class as it does not apply to all subclasses.
 ```java
 public class App {
     public static void main(String[] args) {
