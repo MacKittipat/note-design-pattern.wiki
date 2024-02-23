@@ -271,6 +271,15 @@ class FileStorage implements Storage {
 
 ***
 
+## Summary 
+* Single-responsibility Principle  : A class should have only one job
+* Open-Closed Principle : A class should open for extension and close for mofication 
+* Liskov Substitution Principle : Objects of a superclass should be replaceable with objects of a subclass without affecting the correctness of the program
+* Interface segregation principle : Create small interface with minimal number of method.
+* Dependency inversion : High level modules should not depend on low level modules, both should depend on abstractions to reduce coupling between module
+
+***
+
 **Reference** 
 
 * https://zeroturnaround.com/rebellabs/object-oriented-design-principles-and-the-5-ways-of-creating-solid-applications/
